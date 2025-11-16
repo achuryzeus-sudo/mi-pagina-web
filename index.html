@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mantenimiento de Computadores</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <h1>Mantenimiento de Computadores</h1>
+        <nav>
+            <a href="#inicio">Inicio</a>
+            <a href="#servicios">Servicios</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+    </header>
+
+    <section id="inicio" class="hero">
+        <h2>Reparación, Optimización y Soporte Técnico</h2>
+        <p>Soluciones rápidas y profesionales para tu equipo de cómputo.</p>
+
+        <button class="btn-whatsapp" onclick="abrirWhatsApp()">
+            💬 Contactar por WhatsApp
+        </button>
+    </section>
+
+    <section id="servicios">
+        <h2>Servicios</h2>
+
+        <div class="service-card">
+            <h3>🔧 Mantenimiento Preventivo</h3>
+            <p>Limpieza interna, optimización y prolongación de la vida útil del equipo.</p>
+        </div>
+
+        <div class="service-card">
+            <h3>💻 Reparación de Hardware</h3>
+            <p>Cambio de piezas, diagnósticos y soluciones rápidas.</p>
+        </div>
+
+        <div class="service-card">
+            <h3>⚙ Optimización de Sistema</h3>
+            <p>Aceleración de Windows, eliminación de virus y mejora general.</p>
+        </div>
+
+        <div class="service-card">
+            <h3>📲 Formateo + Backup</h3>
+            <p>Respaldo de información, instalación limpia y actualización del sistema.</p>
+        </div>
+    </section>
+
+    <section id="contacto">
+        <h2>Contacto</h2>
+
+        <form id="formContacto">
+            <label>Tu nombre:</label>
+            <input type="text" id="nombre" required>
+
+            <label>Tu mensaje:</label>
+            <textarea id="mensaje" required></textarea>
+
+            <button type="submit">Enviar por WhatsApp</button>
+        </form>
+
+    </section>
+
+    <footer>
+        <p>© 2025 Servicio Técnico | Todos los derechos reservados</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

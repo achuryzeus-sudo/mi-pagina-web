@@ -1,0 +1,81 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+}
+
+header {
+    background: linear-gradient(90deg, #ff6b6b, #feca57, #1dd1a1, #54a0ff);
+    color: white;
+    padding: 25px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 0 12px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.hero {
+    background: #54a0ff22;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.btn-whatsapp {
+    background: #25d366;
+    border: none;
+    padding: 15px 25px;
+    color: white;
+    font-size: 18px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+section {
+    background: white;
+    padding: 30px;
+    margin: 20px;
+    border-radius: 12px;
+}
+
+.service-card {
+    background: #ffdfdf;
+    padding: 20px;
+    border-radius: 10px;
+    margin: 15px 0;
+}
+
+.service-card:nth-child(2) {
+    background: #ffeccc;
+}
+
+.service-card:nth-child(3) {
+    background: #d8f8e1;
+}
+
+.service-card:nth-child(4) {
+    background: #d6eaff;
+}
+
+form input, 
+form textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+form button {
+    width: 100%;
+    background: #25d366;
+    color: white;
+    padding: 15px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
